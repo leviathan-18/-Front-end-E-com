@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragrances - Products</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" 
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../style.css">
+
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1 id="appTitle">Products</h1>
+      <nav class="categories">
+        <a href="/" class="category-link">All Products</a>
+        <a href="/beauty/" class="category-link">Beauty</a>
+        <a href="/fragrances/" class="category-link">Fragrances</a>
+        <a href="/furniture/" class="category-link">Furniture</a>
+        <a href="/groceries/" class="category-link">Groceries</a>
+      </nav>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search" class="search-input">
+        <i class="fa-brands fa-sistrix search-icon"></i>
+      </div>
+      <div class="icons">
+        <i class="fa-regular fa-circle-user"></i>
+        <i class="fa-regular fa-heart"></i>
+        <i id="cartBtn" class="fa-solid fa-cart-shopping" style="cursor:pointer;"></i>
+      </div>
+      <button id="homeBtn" class="btn" style="display: none;">← Back to Detail</button>
+      <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="homePage" class="container home-container">
+      <aside class="filter-sidebar">
+        <h3>Filters</h3>
+        
+        <!-- Discount Filter -->
+        <div class="filter-group">
+          <h4>Discount</h4>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="discount" value="5" class="filter-input">
+            <span>5% and above</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="discount" value="10" class="filter-input">
+            <span>10% and above</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="discount" value="15" class="filter-input">
+            <span>15% and above</span>
+          </label>
+        </div>
+
+        <!-- Price Filter -->
+        <div class="filter-group">
+          <h4>Price</h4>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="price" value="10" class="filter-input">
+            <span>Less than $10</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="price" value="500" class="filter-input">
+            <span>$500 and below</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="price" value="1000" class="filter-input">
+            <span>$1000 and below</span>
+          </label>
+        </div>
+
+        <!-- Rating Filter -->
+        <div class="filter-group">
+          <h4>Rating</h4>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="rating" value="2" class="filter-input">
+            <span>⭐ 2 and above</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="rating" value="3" class="filter-input">
+            <span>⭐ 3 and above</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="rating" value="4" class="filter-input">
+            <span>⭐ 4 and above</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" name="rating" value="5" class="filter-input">
+            <span>⭐ 5 stars</span>
+          </label>
+        </div>
+      </aside>
+      <div id="productCards" class="products-grid"></div>
+    </div>
+    <div id="detailPage" class="container" style="display: none;">
+      <div id="productDetail" class="detail-container"></div>
+    </div>
+    <div id="cartPage" class="container" style="display: none;">
+      <div id="cartContent" class="cart-container"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Product All rights reserved.</p>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+</html>
